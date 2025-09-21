@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap');
+
+body {
+    font-family: 'Yeseva One', sans-serif;
+}
+
+.newspaper {
+    background-color: #F5F9FC;
+    width: 1000px;
+    border: 1px solid #dcdcdc;
+    margin: auto;
+    height: auto;
+    padding: 50px;
+    overflow: hidden;
+}
+
+.first-row {
+    background-image: url("img/pic0.PNG");
+    height: 190px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.second-row {
+    background-image: url("img/pic3.PNG");
+    height: 245px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.paper-content {
+text-align: center;
+}
+
+.spiderman-image {
+    float: right;
+    width: 55%;
+}
+
+.paper-header {
+    color:#0E2A36;
+    font-size: 95px;
+    text-align: center;
+    font-weight: 1000;
+    margin: 0;
+}
+
+.spiderman-logo {
+width: 180px;
+}
+
+.spiderman-search {
+
+}
+
+.paper-footer {
+    background-color: #f54c39;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    padding: 7px;
+}
